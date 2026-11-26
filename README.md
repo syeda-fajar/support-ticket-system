@@ -47,4 +47,4 @@ cd frontend && npm install && npm run dev
 
 ## Preview
 
-![Support Ticket Portal UI](frontend/screenshot.png)
+![Support Ticket Portal UI]<img width="1290" height="876" alt="Screenshot 2026-11-26 163127" src="https://github.com/user-attachments/assets/a8a4159d-9f6b-4409-b63d-3ca5f657568b" />
