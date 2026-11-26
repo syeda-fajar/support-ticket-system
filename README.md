@@ -45,3 +45,6 @@ cd frontend && npm install && npm run dev
 * **Pagination & Search:** Add search by customer/subject and pagination for larger ticket volumes.
 
 
+## Preview
+
+![Support Ticket Portal UI](frontend/screenshot.png)
